@@ -1,0 +1,7 @@
+{
+  "sources": [
+    { "label": "Example skills", "path": "skills", "kind": "slash" },
+    { "label": "Example subagents", "path": "agents", "kind": "subagent" },
+    { "label": "Example library", "path": "library", "kind": "read" }
+  ]
+}

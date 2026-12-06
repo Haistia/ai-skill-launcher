@@ -1,0 +1,15 @@
+# Dependencies (no trailing slash, so a linked node_modules folder is ignored too)
+node_modules
+
+# Build output and release artifacts
+out/
+dist/
+release/
+*.exe
+*.blockmap
+
+# Local files
+*.log
+.env
+.env.*
+selftest-*/

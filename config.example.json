@@ -1,0 +1,9 @@
+{
+  "sources": [
+    { "label": "Personal skills", "path": "~/.claude/skills", "kind": "slash" },
+    { "label": "Personal subagents", "path": "~/.claude/agents", "kind": "subagent" },
+    { "label": "my-app", "path": "~/code/my-app/.claude/skills", "kind": "slash" },
+    { "label": "my-app subagents", "path": "~/code/my-app/.claude/agents", "kind": "subagent" },
+    { "label": "Team skill library", "path": "~/code/skill-library/skills", "kind": "read", "workspace": "~/code/skill-library" }
+  ]
+}
